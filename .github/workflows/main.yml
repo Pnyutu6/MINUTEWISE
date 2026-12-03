@@ -17,9 +17,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      - uses: android-actions/setup-android@v3
-
       - name: Copy the web app into the Android project
         run: |
           rm -rf android/app/src/main/assets/www
